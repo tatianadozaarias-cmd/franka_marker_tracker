@@ -25,6 +25,8 @@ setup(
 	entry_points={
     		'console_scripts': [
         		'aruco_tracker = franka_marker_tracker.aruco_tracker:main',
-        'camera_publisher = franka_marker_tracker.camera_publisher:main',	 ],
+        'camera_publisher = franka_marker_tracker.camera_publisher:main',
+	'aruco_servo_bridge = franka_marker_tracker.aruco_servo_bridge:main',
+	 ],
 	},
 )
